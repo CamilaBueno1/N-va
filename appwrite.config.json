@@ -1,0 +1,17 @@
+{
+  "projectId": "6b0afd9000224f18a68d",
+  "endpoint": "https://nyc.cloud.appwrite.io/v1",
+  "projectName": "My first project",
+  "databases": [
+    {
+      "databaseId": "6b0afe240036b2138ccd",
+      "name": "NovaMarket",
+      "tables": [
+        {
+          "tableId": "6b0afe390009538c002b",
+          "name": "messages"
+        }
+      ]
+    }
+  ]
+}
