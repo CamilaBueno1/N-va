@@ -1,0 +1,2 @@
+-- Ejecutar después de crear dos usuarios autorizados y reemplazar los UUID
+-- Los datos reproducibles deben crearse con cuentas reales de demostración.

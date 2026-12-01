@@ -1,0 +1,3 @@
+[functions.appwrite-chat]
+# La función verifica el JWT con Supabase Auth antes de realizar cualquier operación.
+verify_jwt = false
